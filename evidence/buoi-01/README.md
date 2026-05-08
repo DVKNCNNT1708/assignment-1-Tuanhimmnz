@@ -4,12 +4,12 @@ Thư mục này dùng để nộp minh chứng thiết lập môi trường lab.
 
 ## Sinh viên điền thông tin
 
-- Họ tên:
-- Mã sinh viên:
-- Nhóm:
-- Vai trò dự kiến trong nhóm:
-- Hệ điều hành:
-- Ghi chú:
+- Họ tên: Dương Trọng Tuấn
+- Mã sinh viên: 1771020715
+- Nhóm: Chưa cập nhật
+- Vai trò dự kiến trong nhóm: Phụ trách Service Analytics
+- Hệ điều hành: Windows
+- Ghi chú: Đã chạy script kiểm tra môi trường và sinh minh chứng Buổi 1.
 
 ## Các file minh chứng nên có
 
